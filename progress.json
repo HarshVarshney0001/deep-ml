@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:19:51.281Z",
+  "generated_at": "2026-12-03T05:24:16.620Z",
   "items": {
     "problem:30": {
       "kind": "problem",
@@ -141,6 +141,19 @@
       "path": "problems/0052-implement-recall-metric-in-binary-classification",
       "first_solved_at": "2026-12-03T05:19:35.249Z",
       "last_pushed_at": "2026-12-03T05:19:49.609Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:56": {
+      "kind": "problem",
+      "id": "56",
+      "title": "KL Divergence Between Two Normal Distributions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/56",
+      "path": "problems/0056-kl-divergence-between-two-normal-distributions",
+      "first_solved_at": "2026-12-03T05:24:14.921Z",
+      "last_pushed_at": "2026-12-03T05:24:14.921Z",
       "language": "python",
       "lines": 10
     }
