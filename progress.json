@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:24:16.620Z",
+  "generated_at": "2026-12-03T05:35:10.816Z",
   "items": {
     "problem:30": {
       "kind": "problem",
@@ -154,6 +154,19 @@
       "path": "problems/0056-kl-divergence-between-two-normal-distributions",
       "first_solved_at": "2026-12-03T05:24:14.921Z",
       "last_pushed_at": "2026-12-03T05:24:14.921Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:61": {
+      "kind": "problem",
+      "id": "61",
+      "title": "Implement F-Score Calculation for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/61",
+      "path": "problems/0061-implement-f-score-calculation-for-binary-classification",
+      "first_solved_at": "2026-12-03T05:35:09.144Z",
+      "last_pushed_at": "2026-12-03T05:35:09.144Z",
       "language": "python",
       "lines": 10
     }
