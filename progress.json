@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:19:37.467Z",
+  "generated_at": "2026-12-03T05:19:51.281Z",
   "items": {
     "problem:30": {
       "kind": "problem",
@@ -140,7 +140,7 @@
       "url": "https://www.deep-ml.com/problems/52",
       "path": "problems/0052-implement-recall-metric-in-binary-classification",
       "first_solved_at": "2026-12-03T05:19:35.249Z",
-      "last_pushed_at": "2026-12-03T05:19:35.249Z",
+      "last_pushed_at": "2026-12-03T05:19:49.609Z",
       "language": "python",
       "lines": 10
     }
