@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:19:37.713Z",
+  "generated_at": "2026-12-04T06:28:58.255Z",
   "items": {
     "problem:30": {
       "kind": "problem",
@@ -195,6 +195,19 @@
       "last_pushed_at": "2026-12-04T06:19:35.788Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:66": {
+      "kind": "problem",
+      "id": "66",
+      "title": "Implement Orthogonal Projection of a Vector onto a Line",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/66",
+      "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
+      "first_solved_at": "2026-12-04T06:28:56.447Z",
+      "last_pushed_at": "2026-12-04T06:28:56.447Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
